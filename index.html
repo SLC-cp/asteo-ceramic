@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>セラミック治療ページ デザインカンプ｜神戸三宮アステオ歯科</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;background:#dfe4ec;color:#1b2a3d;display:flex;flex-direction:column}
+.bar{flex:none;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 16px;background:#071b3a;color:#fff}
+.bar h1{margin:0;font-size:15px;font-weight:600;letter-spacing:.04em;margin-right:auto}
+.tabs{display:flex;gap:4px;background:rgba(255,255,255,.12);padding:4px;border-radius:6px}
+.tabs button{border:0;background:transparent;color:#fff;font:inherit;font-size:14px;padding:8px 14px;min-height:40px;border-radius:4px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:#fff;color:#071b3a;font-weight:700}
+.bar .sub{font-size:12px;color:#c3d0e2}
+.bar a{color:#e3c98a;font-size:13px}
+.stage{flex:1 1 auto;min-height:0;display:flex;justify-content:center;padding:16px;overflow:hidden}
+.frame{position:relative;background:#fff;box-shadow:0 10px 40px rgba(7,27,58,.25);overflow:hidden;flex:none}
+.frame.dev{border-radius:18px;outline:10px solid #1b2a3d}
+iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#fff}
+@media (max-width:600px){.bar h1{font-size:13px;width:100%}.stage{padding:0}.frame.dev{border-radius:0;outline:0}}
+</style>
+</head>
+<body>
+<header class="bar">
+<h1>セラミック治療ページ デザインカンプ</h1>
+<span class="sub">PC 1440px</span>
+<span class="sub" id="scale"></span>
+</header>
+<div class="stage" id="stage"><div class="frame" id="frame"><iframe id="view" title="カンプ"></iframe></div></div>
+<script>
+// 端末ごとの実寸幅で表示し、画面に入りきらないときは縮小する（中のスクロールはカンプ側で行う）
+const W = { pc: 1440 };
+const stage = document.getElementById('stage'), frame = document.getElementById('frame'), view = document.getElementById('view');
+let cur = '';
+function fit() {
+  const w = W[cur], pad = innerWidth <= 600 ? 0 : 32;
+  const availW = stage.clientWidth - pad, availH = stage.clientHeight - pad;
+  const s = Math.min(1, availW / w);
+  const h = cur === 'pc' ? availH / s : Math.min(availH / s, cur === 'sp' ? 844 : 1024);
+  view.style.width = w + 'px'; view.style.height = h + 'px'; view.style.transform = 'scale(' + s + ')';
+  frame.style.width = w * s + 'px'; frame.style.height = h * s + 'px';
+  frame.classList.toggle('dev', cur !== 'pc');
+  document.getElementById('scale').textContent = s < 1 ? Math.round(s * 100) + '%表示' : '実寸表示';
+}
+function show(d) {
+  if (!W[d]) d = 'pc';
+  if (d !== cur) { cur = d; view.src = 'full/' + d + '.html?t=' + Date.now(); /* 毎回最新を取りに行く（ブラウザの10分キャッシュを避ける） */ }
+  document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.d === d));
+  if (location.hash.slice(1) !== d) history.replaceState(null, '', '#' + d);
+  fit();
+}
+document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => show(b.dataset.d)));
+addEventListener('resize', fit);
+addEventListener('hashchange', () => show(location.hash.slice(1)));
+show('pc');
+</script>
+</body>
+</html>
