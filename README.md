@@ -5,25 +5,28 @@
 
 ## 見方
 
-https://slc-cp.github.io/asteo-ceramic/ を開くと、PC版（1440px）を1ページ通しで確認できます。画面に入りきらない幅は自動で縮小表示します。
-現在はPC版のみです（タブレット版・SP版は未作成）。
+https://slc-cp.github.io/asteo-ceramic/ を開くと、上部のボタンで PC（1440px）・タブレット（768px）・SP（390px）を切り替えて、1ページ通しで確認できます。画面に入りきらない幅は自動で縮小表示します。
+端末を指定したURL：`#pc`・`#tablet`・`#sp`（例：https://slc-cp.github.io/asteo-ceramic/#sp ）。何も指定しない場合は、開いた端末の幅に合わせて選ばれます。
 
 | 版 | 基準幅 | ファイル |
 |---|---|---|
-| PC版 | 1440px | `comps/pc-1.html`（ヘッダー〜症例）、`comps/pc-2.html`（種類と選び方〜治療の流れ）、`comps/pc-3.html`（リスク・副作用〜フッター） |
+| PC版 | 1440px | `full/pc.html`（通し）、`comps/pc-1.html`（ヘッダー〜症例）、`comps/pc-2.html`（種類と選び方〜治療の流れ）、`comps/pc-3.html`（リスク・副作用〜フッター） |
+| タブレット版 | 768px | `full/tablet.html`（通し） |
+| SP版 | 390px | `full/sp.html`（通し） |
 
-※ デザインツールの高さ上限（8,000px）に合わせて、1ページを3ファイルに分けています。実装時は上から順につなげた1ページになります。
+※ タブレット版・SP版は、PC版と同じ内容に端末ごとのレイアウト指定（`build_site.py` 内）を重ねて作っています。デザインツール（Claude Design キャンバス）にあるのはPC版のみです。
+※ SP版の比較表（素材の比較・保険との違い）は、横にスクロールして見る形です。
 
 ## フォルダ構成
 
 ```
-index.html     ビューアー（入口）
-full/pc.html   1ページ通し版
+index.html     切替ビューアー（入口）
+full/          端末ごとの1ページ通し版（pc・tablet・sp）
 comps/         ブラウザで開ける閲覧用HTML（画像は ../img/ を参照）
 img/           カンプで使用している画像
 source/        デザインツール（Claude Design キャンバス）用の元ファイル（.dc.html・canvas.json）
 gen.py         source/ を作るスクリプト
-build_site.py  source/ から comps/・full/・img/ を作るスクリプト
+build_site.py  source/ から comps/・full/・img/ を作るスクリプト（タブレット版・SP版もここで作る）
 ```
 
 ## 確認待ちの事項

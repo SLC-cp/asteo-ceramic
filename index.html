@@ -26,13 +26,18 @@ iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#
 <body>
 <header class="bar">
 <h1>セラミック治療ページ デザインカンプ</h1>
-<span class="sub">PC 1440px</span>
+<div class="tabs" role="group" aria-label="表示する端末">
+<button type="button" data-d="pc">PC 1440</button>
+<button type="button" data-d="tablet">タブレット 768</button>
+<button type="button" data-d="sp">SP 390</button>
+</div>
 <span class="sub" id="scale"></span>
+
 </header>
 <div class="stage" id="stage"><div class="frame" id="frame"><iframe id="view" title="カンプ"></iframe></div></div>
 <script>
 // 端末ごとの実寸幅で表示し、画面に入りきらないときは縮小する（中のスクロールはカンプ側で行う）
-const W = { pc: 1440 };
+const W = { pc: 1440, tablet: 768, sp: 390 };
 const stage = document.getElementById('stage'), frame = document.getElementById('frame'), view = document.getElementById('view');
 let cur = '';
 function fit() {
@@ -55,7 +60,7 @@ function show(d) {
 document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => show(b.dataset.d)));
 addEventListener('resize', fit);
 addEventListener('hashchange', () => show(location.hash.slice(1)));
-show('pc');
+show(location.hash.slice(1) || (innerWidth < 600 ? 'sp' : innerWidth < 1100 ? 'tablet' : 'pc'));
 </script>
 </body>
 </html>

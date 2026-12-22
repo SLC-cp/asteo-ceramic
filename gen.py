@@ -3,7 +3,7 @@ import os, json, re, sys
 OUT = sys.argv[1]
 B = {
  's3':'d813941c182d6a1c5ed5326f36edaecf', 's4':'60fae1114dc96cf1be388dc0667448d8', 's6':'ecc2990826e8ac886b87748c4f0856dd', 'olam':'7488d52593470a03c5c9cb22a62f7d5d', 'odir':'2458e6aa3e7aebd9f98f8dc416b21024', 'owhi':'f6092ee89abe5ea44445b17c99cbec0a', 'ncta':'f544b263814c4b7a39b460b094ecf926',
- 'logo':'90bb8ab3c05008909cf72fabe1c7894e','fv':'d30350b8c646d50b3372d62bfe88b53d','tooth3d':'4f0f149060b3f663e28aea4fbba3e33b',
+ 'logo':'90bb8ab3c05008909cf72fabe1c7894e','fv':'d921412996b80cc2a9e497acb1e0f1af','tooth3d':'4f0f149060b3f663e28aea4fbba3e33b',
  'counsel':'f95359123284329da6c9c89316fce4c3','shield02':'7db2c1f93a70f580bfa3d2efe239bc8c','shield03':'0a313c17873ae4bbef852ab209437f74',
  'flow01':'c04e3475af1c16fabf9448929f837fe0','flow02':'828e2e50c015613751cfb43253528e74','flow06':'77d02964c1e7749557c852412c825eb8',
  'xb':'8cad12e08568bbc523f9466541b4fbf3','xa':'bee906e184fba7c348a10c99e07a8264','faqicon':'415282da8bbe9a04836ddf06741282a2',
@@ -107,7 +107,7 @@ tiles = ''
 for t, ic in [('金属を使わない', ICONS[3]), ('素材ごとに保証', '<path %s d="M22.5 2.6l3.4 1.3v2.9c0 2.2-1.4 3.8-3.4 4.6-2-.8-3.4-2.4-3.4-4.6V3.9z"></path>' % G), ('料金を掲載', '<circle %s cx="22.5" cy="6.6" r="4.3"></circle><path %s d="M20.9 4.6l1.6 2.2 1.6-2.2M22.5 6.8v2.4M21 7.4h3"></path>' % (G, G)), ('症例を掲載', ICONS[0])]:
     tiles += '<li style="background: #ffffff; border: 1px solid #c9dbef; padding: 8px 6px 6px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: flex-start"><span class="mc" style="font-size: 15px; font-weight: 600; color: #1f4e8c; line-height: 1.4">%s</span><span style="display: block; margin-top: 2px">%s</span></li>' % (t, wicon(ic, 'f%d' % len(tiles), 48, '-1 -2 30 30', '1'))
 A += '''<section id="top" style="position: relative; min-height: 660px; background: #dfe7f1; overflow: hidden; padding: 36px 0 40px">
-<img src="%s" alt="患者さまに説明する院長" style="position: absolute; inset: 0; width: 100%%; height: 100%%; object-fit: cover; object-position: 50%% 12%%">
+<img src="%s" alt="診療中の院長" style="position: absolute; top: -22px; left: max(690px, calc(100%% - 725px)); width: 1120px; max-width: none; height: auto; -webkit-mask-image: linear-gradient(90deg, transparent, #000 13%%); mask-image: linear-gradient(90deg, transparent, #000 13%%)">
 <div style="position: relative; z-index: 1; margin-left: max(24px, calc((100%% - 1160px) / 2)); width: 440px; background: rgba(255,255,255,.94); padding: 26px 30px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; box-shadow: 0 10px 30px rgba(7,27,58,.12)">
 <img src="%s" alt="神戸三宮アステオ歯科" style="height: 40px; width: auto; display: block">
 <p class="mc" style="font-size: 14px; color: #55637a; letter-spacing: .04em">JR三ノ宮駅西口すぐ「神戸三宮アステオ歯科」</p>
