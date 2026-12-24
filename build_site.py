@@ -77,11 +77,20 @@ CSS = {
 #reserve{padding:72px 0 0!important}
 .pg h2{font-size:30px!important;letter-spacing:.08em!important}
 .pg p[style*="font-size: 24px"]{font-size:22px!important}
-#top{background:#dfe7f1!important;overflow:hidden!important;padding:32px 0!important}
-#top>img{top:-10px!important;left:200px!important;width:980px!important;max-width:none!important;height:auto!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 13%)!important;mask-image:linear-gradient(90deg,transparent,#000 13%)!important}
-#top>div:nth-of-type(1){width:410px!important;margin:0 0 0 24px!important;padding:26px 20px 28px!important;background:rgba(255,255,255,.94)!important}
+#top{background:#dfe7f1!important;overflow:hidden!important;padding:20px 0!important}
+#top>img{top:-40px!important;left:200px!important;width:980px!important;max-width:none!important;height:auto!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 13%)!important;mask-image:linear-gradient(90deg,transparent,#000 13%)!important}
+#top>div:nth-of-type(1){width:410px!important;margin:0 0 0 24px!important;padding:16px 20px 18px!important;gap:8px!important;background:rgba(255,255,255,.94)!important}
+#top>div:nth-of-type(1)>img{height:32px!important}
+#top h1{padding:7px 14px!important}
+#top>div:nth-of-type(1)>p[style*="text-align: left"]{font-size:14px!important;line-height:1.7!important}
+#top>div:nth-of-type(1)>ul{gap:6px!important}
+#top>div:nth-of-type(1)>ul>li{padding:5px 6px 3px!important}
+#top>div:nth-of-type(1)>ul svg{width:36px;height:36px}
+#top>div:nth-of-type(1)>div{gap:6px!important}
+#top>div:nth-of-type(1)>div>a{min-height:52px!important;padding:6px 16px!important}
+#top>div:nth-of-type(1) a span.gr{font-size:26px!important}
 #top>div:nth-of-type(1)>p.mc[style*="font-size: 17px"]{font-size:16px!important}
-#top>div:nth-of-type(2){top:32px!important;right:20px}
+#top>div:nth-of-type(2){top:20px!important;right:20px}
 #top>div:nth-of-type(2)>div{justify-content:flex-start!important;gap:8px!important}
 #top>div:nth-of-type(2)>p{font-size:12px!important;padding:6px 2px!important;margin-top:8px!important}
 #top .vt[style*="font-size: 40px"]{font-size:26px!important;padding:12px 16px!important}
