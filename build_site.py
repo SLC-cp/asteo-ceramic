@@ -77,14 +77,14 @@ CSS = {
 #reserve{padding:72px 0 0!important}
 .pg h2{font-size:30px!important;letter-spacing:.08em!important}
 .pg p[style*="font-size: 24px"]{font-size:22px!important}
-#top{padding:452px 0 40px!important}
-#top>img{height:500px!important;object-position:50% 20%}
+#top{padding:512px 0 40px!important}
+#top>img{height:560px!important;object-position:50% 20%}
 #top>div:nth-of-type(1){margin:0 48px!important;padding:32px 36px!important}
 #top>div:nth-of-type(2){top:24px!important;right:40px}
 #top>div:nth-of-type(2)>div{justify-content:flex-start!important}
-#top>div:nth-of-type(2)>p{font-size:15px!important;padding:6px 12px!important;margin-top:10px!important}
-#top .vt[style*="font-size: 34px"]{font-size:25px!important;padding:14px 8px!important}
-#top .vt[style*="margin-top: 56px"]{margin-top:24px!important}
+#top>div:nth-of-type(2)>p{font-size:14px!important;padding:6px 4px!important;margin-top:10px!important}
+#top .vt[style*="font-size: 40px"]{font-size:30px!important;padding:14px 14px!important}
+#top .vt[style*="margin-top: 56px"]{margin-top:16px!important}
 #worry .in>img{height:260px!important;object-position:50% 30%!important}
 #worry ul{gap:20px!important;padding:28px 24px!important;margin-top:36px!important}
 #worry ul>li{width:calc((100% - 40px) / 3)!important}
@@ -119,8 +119,8 @@ CSS = {
 #top>div:nth-of-type(1){margin:0 16px!important;padding:24px 20px!important;gap:16px!important}
 #top>div:nth-of-type(2){top:22px!important;right:12px}
 #top>div:nth-of-type(2)>div{gap:6px!important;justify-content:flex-start!important}
-#top>div:nth-of-type(2)>p{font-size:13px!important;letter-spacing:.02em!important;padding:6px 10px!important;margin-top:8px!important}
-#top .vt[style*="font-size: 34px"]{font-size:20px!important;padding:10px 5px!important}
+#top>div:nth-of-type(2)>p{font-size:12px!important;padding:6px 2px!important;margin-top:6px!important}
+#top .vt[style*="font-size: 40px"]{font-size:24px!important;padding:10px 17px!important}
 #top .vt[style*="margin-top: 56px"]{margin-top:28px!important}
 #top h1 span{font-size:22px!important}
 #top a span.gr{font-size:26px!important}
