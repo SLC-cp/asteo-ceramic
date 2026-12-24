@@ -39,7 +39,8 @@ for i, nm in enumerate(['Main', 'PC2', 'PC3']):
     io.open(os.path.join(R, 'comps', 'pc-%d.html' % (i + 1)), 'w', encoding='utf-8', newline='\n').write(s)
     a = s.index('<div class="pg"'); a2 = s.index('>', a) + 1; b = s.rindex('</div>')
     parts.append((s[:a2], s[a2:b], s[b:]))
-head = re.sub(r'<title>.*?</title>', '<title>PC版（1440px）｜セラミック治療ページ デザインカンプ</title>', parts[0][0], flags=re.S)
+TITLE = '三宮のセラミック治療｜審美歯科なら神戸三宮アステオ歯科'
+head = re.sub(r'<title>.*?</title>', '<title>%s</title>' % TITLE, parts[0][0], flags=re.S)
 full = head + ''.join(p[1] for p in parts) + parts[0][2]
 
 # ---- タブレット版（768px）・SP版（390px）：PC版の内容に、端末ごとのレイアウト指定を重ねて作る ----
@@ -80,9 +81,9 @@ CSS = {
 #top>img{height:500px!important;object-position:50% 20%}
 #top>div:nth-of-type(1){margin:0 48px!important;padding:32px 36px!important}
 #top>div:nth-of-type(2){top:40px!important;right:40px}
-#top .vt[style*="font-size: 44px"]{font-size:40px!important;padding:16px 9px!important}
-#top .vt[style*="font-size: 22px"]{font-size:20px!important;padding:16px 8px!important}
-#top .vt[style*="margin-top: 70px"]{margin-top:64px!important}
+#top .vt[style*="font-size: 34px"]{font-size:28px!important;padding:14px 8px!important}
+#top .vt[style*="font-size: 19px"]{font-size:16px!important;padding:14px 7px!important}
+#top .vt[style*="margin-top: 56px"]{margin-top:40px!important}
 #worry .in>img{height:260px!important;object-position:50% 30%!important}
 #worry ul{gap:20px!important;padding:28px 24px!important;margin-top:36px!important}
 #worry ul>li{width:calc((100% - 40px) / 3)!important}
@@ -117,9 +118,9 @@ CSS = {
 #top>div:nth-of-type(1){margin:0 16px!important;padding:24px 20px!important;gap:16px!important}
 #top>div:nth-of-type(2){top:22px!important;right:12px}
 #top>div:nth-of-type(2)>div{gap:6px!important}
-#top .vt[style*="font-size: 44px"]{font-size:26px!important;padding:10px 6px!important}
-#top .vt[style*="font-size: 22px"]{font-size:15px!important;padding:10px 5px!important}
-#top .vt[style*="margin-top: 70px"]{margin-top:42px!important}
+#top .vt[style*="font-size: 34px"]{font-size:20px!important;padding:10px 5px!important}
+#top .vt[style*="font-size: 19px"]{font-size:14px!important;padding:10px 4px!important}
+#top .vt[style*="margin-top: 56px"]{margin-top:28px!important}
 #top h1 span{font-size:22px!important}
 #top a span.gr{font-size:26px!important}
 #worry .in>img{height:200px!important;object-position:50% 30%!important}
@@ -157,8 +158,8 @@ CSS = {
 #faq summary{padding:14px 14px!important}
 #faq summary h3{font-size:17px!important}
 #faq details>div{padding:0 16px 18px!important}
-#faq .in>div:last-child{flex-direction:column;text-align:center;gap:8px!important}
 #other ul{grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
+.pg section[style*="background: #071b3a"] p.mc[style*="font-size: 22px"]{font-size:20px!important;letter-spacing:.04em!important}
 #reserve>div:first-child{flex-direction:column}
 #reserve>div:first-child>div:first-child{padding:0 20px 24px!important}
 #reserve h2{writing-mode:horizontal-tb!important;white-space:normal!important;text-align:center}
@@ -177,7 +178,6 @@ W = {'tablet': 768, 'sp': 390}; NM = {'tablet': 'タブレット版（768px）',
 logo = name([k for k, v in B.items() if v == 'logo'][0])
 for dev in ('tablet', 'sp'):
     t = full.replace('content="width=1440"', 'content="width=%d"' % W[dev], 1)
-    t = re.sub(r'<title>.*?</title>', '<title>%s｜セラミック治療ページ デザインカンプ</title>' % NM[dev], t, count=1, flags=re.S)
     t = re.sub(r'<header .*?</header>', lambda m: HDR[dev] % logo, t, count=1, flags=re.S)
     t = t.replace('</style>', CSS[dev] + '</style>', 1)
     io.open(os.path.join(R, 'full', dev + '.html'), 'w', encoding='utf-8', newline='\n').write(t)
