@@ -78,7 +78,7 @@ CSS = {
 .pg h2{font-size:30px!important;letter-spacing:.08em!important}
 .pg p[style*="font-size: 24px"]{font-size:22px!important}
 #top{background:#dfe7f1!important;overflow:hidden!important;padding:20px 0!important}
-#top>img{top:-20px!important;left:226px!important;width:800px!important;max-width:none!important;height:auto!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 13%)!important;mask-image:linear-gradient(90deg,transparent,#000 13%)!important}
+#top>img{top:-20px!important;left:271px!important;width:800px!important;max-width:none!important;height:auto!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 13%)!important;mask-image:linear-gradient(90deg,transparent,#000 13%)!important}
 #top>div:nth-of-type(1){zoom:.78;width:410px!important;margin:0 0 0 28px!important;padding:16px 20px 18px!important;gap:8px!important;background:rgba(255,255,255,.94)!important}
 #top>div:nth-of-type(1)>img{height:32px!important}
 #top h1{padding:7px 14px!important}
@@ -90,11 +90,11 @@ CSS = {
 #top>div:nth-of-type(1)>div>a{min-height:52px!important;padding:6px 16px!important}
 #top>div:nth-of-type(1) a span.gr{font-size:26px!important}
 #top>div:nth-of-type(1)>p.mc[style*="font-size: 17px"]{font-size:16px!important}
-#top>div:nth-of-type(2){top:20px!important;right:12px}
+#top>div:nth-of-type(2){top:12px!important;right:12px}
 #top>div:nth-of-type(2)>div{justify-content:flex-start!important;gap:8px!important}
 #top>div:nth-of-type(2)>p{font-size:12px!important;padding:6px 2px!important;margin-top:8px!important}
 #top .vt[style*="font-size: 40px"]{font-size:24px!important;padding:12px 15px!important}
-#top .vt[style*="margin-top: 56px"]{margin-top:16px!important}
+#top .vt[style*="margin-top: 56px"]{margin-top:8px!important}
 #worry .in>img{height:260px!important;object-position:50% 30%!important}
 #worry ul{gap:20px!important;padding:28px 24px!important;margin-top:36px!important}
 #worry ul>li{width:calc((100% - 40px) / 3)!important}
