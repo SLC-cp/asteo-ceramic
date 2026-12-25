@@ -83,18 +83,18 @@ CSS = {
 #top>div:nth-of-type(1)>img{height:32px!important}
 #top h1{padding:7px 14px!important}
 #top>div:nth-of-type(1)>p[style*="text-align: left"]{font-size:15px!important;line-height:1.7!important}
-#top>div:nth-of-type(1)>ul{gap:6px!important}
-#top>div:nth-of-type(1)>ul>li{padding:5px 6px 3px!important}
-#top>div:nth-of-type(1)>ul svg{width:36px;height:36px}
 #top>div:nth-of-type(1)>div{gap:6px!important}
 #top>div:nth-of-type(1)>div>a{min-height:52px!important;padding:6px 16px!important}
 #top>div:nth-of-type(1) a span.gr{font-size:26px!important}
-#top>div:nth-of-type(1)>p.mc[style*="font-size: 17px"]{font-size:16px!important}
 #top>div:nth-of-type(2){top:12px!important;right:12px}
 #top>div:nth-of-type(2)>div{justify-content:flex-start!important;gap:8px!important}
-#top>div:nth-of-type(2)>p{font-size:12px!important;padding:6px 2px!important;margin-top:8px!important}
-#top .vt[style*="font-size: 40px"]{font-size:24px!important;padding:12px 15px!important}
-#top .vt[style*="margin-top: 56px"]{margin-top:8px!important}
+#top>p{right:124px!important;bottom:12px!important;font-size:12px!important;padding:6px 8px!important}
+#top .vt{font-size:19px!important;padding:10px 13px!important}
+#top .vt[style*="margin-top: 40px"]{margin-top:8px!important}
+#top+div{padding:12px 16px!important}
+#top+div li{gap:6px!important;padding:4px 4px!important}
+#top+div li>span.mc{font-size:15px!important}
+#top+div svg{width:34px;height:34px}
 #worry .in>img{height:260px!important;object-position:50% 30%!important}
 #worry ul{gap:20px!important;padding:28px 24px!important;margin-top:36px!important}
 #worry ul>li{width:calc((100% - 40px) / 3)!important}
@@ -129,9 +129,16 @@ CSS = {
 #top>div:nth-of-type(1){margin:0 16px!important;padding:24px 20px!important;gap:16px!important}
 #top>div:nth-of-type(2){top:22px!important;right:12px}
 #top>div:nth-of-type(2)>div{gap:6px!important;justify-content:flex-start!important}
-#top>div:nth-of-type(2)>p{font-size:12px!important;padding:6px 2px!important;margin-top:6px!important}
-#top .vt[style*="font-size: 40px"]{font-size:24px!important;padding:10px 17px!important}
-#top .vt[style*="margin-top: 56px"]{margin-top:28px!important}
+#top>p{right:auto!important;left:12px!important;bottom:auto!important;top:330px!important;font-size:13px!important;padding:8px 10px!important}
+#top .vt{font-size:22px!important;padding:10px 15px!important}
+#top .vt[style*="margin-top: 40px"]{margin-top:24px!important}
+#top+div{padding:8px 12px!important}
+#top+div ul{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#top+div li{gap:6px!important;padding:8px 4px!important}
+#top+div li:nth-child(3){border-left:0!important}
+#top+div li:nth-child(n+3){border-top:1px solid #c9dbef}
+#top+div li>span.mc{font-size:15px!important;white-space:nowrap}
+#top+div svg{width:34px;height:34px}
 #top h1 span{font-size:22px!important}
 #top a span.gr{font-size:26px!important}
 #worry .in>img{height:200px!important;object-position:50% 30%!important}
@@ -148,7 +155,7 @@ CSS = {
 #scase dl{grid-template-columns:minmax(0,1fr)!important}
 #scase figure img{height:140px!important}
 .pg div[style*="margin-right: -6px"]{margin-right:-20px!important;overflow-x:auto}
-#type .tb{min-width:760px}
+#type .tb{min-width:600px}
 #compare .tb{min-width:660px}
 #type div[style*="margin-right: -6px"]::before,#compare div[style*="margin-right: -6px"]::before{content:"← 表は横にスクロールできます →";display:block;position:sticky;left:0;font-size:13px;color:#55637a;padding-bottom:6px}
 #price .tb th,#price .tb td{padding:12px 6px!important}
