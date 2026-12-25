@@ -86,9 +86,9 @@ CSS = {
 #top>div:nth-of-type(1)>div{gap:6px!important}
 #top>div:nth-of-type(1)>div>a{min-height:52px!important;padding:6px 16px!important}
 #top>div:nth-of-type(1) a span.gr{font-size:26px!important}
-#top>div:nth-of-type(2){top:12px!important;right:12px}
+#top>div:nth-of-type(2){top:12px!important;right:116px}
 #top>div:nth-of-type(2)>div{justify-content:flex-start!important;gap:8px!important}
-#top>p{right:124px!important;bottom:12px!important;font-size:12px!important;padding:6px 8px!important}
+#top>p{right:12px!important;bottom:12px!important;font-size:12px!important;padding:6px 8px!important}
 #top .vt{font-size:19px!important;padding:10px 13px!important}
 #top .vt[style*="margin-top: 40px"]{margin-top:8px!important}
 #top+div{padding:12px 16px!important}
@@ -125,11 +125,11 @@ CSS = {
 .pg :is(p,dd,dt,td,li,dl,div)[style*="font-size: 15px"]{font-size:16px!important}
 .pg [style*="margin-top: 56px"]{margin-top:40px!important}
 #top{padding:422px 0 32px!important}
-#top>img{height:470px!important;object-position:20% 20%}
+#top>img{top:-28px!important;height:470px!important;object-position:20% 20%}
 #top>div:nth-of-type(1){margin:0 16px!important;padding:24px 20px!important;gap:16px!important}
 #top>div:nth-of-type(2){top:22px!important;right:12px}
 #top>div:nth-of-type(2)>div{gap:6px!important;justify-content:flex-start!important}
-#top>p{right:auto!important;left:12px!important;bottom:auto!important;top:330px!important;font-size:13px!important;padding:8px 10px!important}
+#top>p{right:auto!important;left:54px!important;bottom:auto!important;top:338px!important;font-size:13px!important;padding:8px 10px!important}
 #top .vt{font-size:22px!important;padding:10px 15px!important}
 #top .vt[style*="margin-top: 40px"]{margin-top:24px!important}
 #top+div{padding:8px 12px!important}
